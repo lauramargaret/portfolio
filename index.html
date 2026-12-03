@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Laura Porcincula Portfolio</title>
+<meta name="description" content="Portfolio of Laura Porcincula: Customer Marketing, community, and customer education work, including lifecycle email, webinars, product launches, and customer stories.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: warm, confident, professional; a marketer's work speaks first.
+   IDEA: a greenhouse field journal: each piece of work is a pressed specimen with a label.
+   PICTURE: headshot on a light-to-deep green gradient disc.
+   COLOUR and TYPE: white ground, sage greens in soft gradients, forest text and buttons, dusty lavender accent, antique gold for honors; Fraunces + Montserrat.
+   LAYOUT: light gradient hero band, then light sections; samples as expandable cards. */
+:root{color-scheme:light;
+--bg:#ffffff;--card:#ffffff;--ink:#1f2b24;--soft:#4f5e54;
+--forest:#2f5d46;--deep:#1f3d2e;--leaf:#6f9e78;--sage:#a9c3a0;--mist:#f1f6ee;--pale:#e3ecdf;--line:#dbe5d7;
+--lav:#6a5b9e;--lavpale:#efecf8;
+--grad-hero:linear-gradient(135deg,#ffffff 0%,#f1f6ee 45%,#d9e8d4 100%);
+--grad-band:linear-gradient(180deg,#f1f6ee,#ffffff);
+--grad-btn:linear-gradient(135deg,#3d7353,#2f5d46);--gold:#8a6a2a;--goldpale:#f6efdf}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Montserrat,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.1;text-wrap:balance;margin:0}
+h2{font-size:clamp(30px,4vw,42px);color:var(--forest)}
+a{color:var(--forest)}a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--lav);outline-offset:3px}
+.band{padding:clamp(40px,6vw,88px) max(5vw,16px)}.wrap{max-width:1140px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;gap:.5rem;min-height:44px;padding:.7rem 1.3rem;border-radius:6px;font-weight:600;text-decoration:none;background:var(--grad-btn);color:#fff;border:2px solid #2f5d46}
+.btn:hover{background:#1f3d2e}
+.btn.ghost{background:transparent;color:var(--forest);border-color:var(--leaf)}
+.btn.ghost:hover{background:var(--pale)}
+.skip{position:absolute;left:-999px}.skip:focus{left:16px;top:16px;z-index:9;background:#fff;color:#1f3d2e;padding:.6rem 1rem;border-radius:6px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:.6rem max(5vw,16px)}
+nav .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-end;gap:.5rem 1.5rem}
+nav .name{font-family:Fraunces,Georgia,serif;font-size:20px;color:var(--deep);text-decoration:none}
+nav ul{display:flex;flex-wrap:wrap;gap:.25rem 1.25rem;list-style:none;margin:0;padding:0}
+nav ul a{color:var(--soft);text-decoration:none;font-weight:500;font-size:15px;display:inline-block;padding:.5rem 0}
+nav ul a:hover{color:var(--forest);text-decoration:underline}
+</style>
+<nav aria-label="Main">
+  <div class="wrap">
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#career">Career</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main id="main">
+<style>
+.hero{background:#ffffff;color:var(--ink);position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(24px,5vw,64px);align-items:center}
+.hero .role{color:var(--lav);font-weight:600;font-size:15px;margin:0 0 .9rem}
+.hero h1{font-size:clamp(40px,6vw,64px);color:var(--deep)}
+.hero p.lede{font-size:18px;max-width:34em;color:var(--soft);margin:1.2rem 0 1.8rem}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:.75rem}
+.portrait{position:relative;aspect-ratio:1;max-width:420px;width:100%;justify-self:center}
+.portrait{border-radius:50%;overflow:hidden;background:linear-gradient(150deg,#eef4ea 0%,#a9c3a0 50%,#5f8f6b 100%);box-shadow:0 18px 40px rgba(47,93,70,.18)}
+.portrait img{position:absolute;left:2%;top:8%;width:96%;height:auto}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin-top:clamp(32px,5vw,56px)}
+.facts div{background:linear-gradient(180deg,#f1f6ee,#ffffff);padding:1.1rem 1.3rem;border:1px solid var(--line);border-radius:10px;box-shadow:0 6px 18px rgba(47,93,70,.08)}
+.facts b{display:block;font-family:Fraunces,Georgia,serif;font-size:26px;color:var(--forest);font-weight:600}
+.facts span{font-size:14px;color:var(--soft)}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr}.portrait{max-width:300px;order:-1}.facts{grid-template-columns:1fr}}
+</style>
+<section class="band hero" id="top">
+  <div class="wrap">
+    <div>
+      <p class="role">Customer Marketing · Community · Customer Education</p>
+      <h1>Laura Porcincula</h1>
+      <p class="lede">I create programs that help customers succeed, connect, and grow. This portfolio covers my work across Customer Marketing, Community, and Digital Customer Success, including lifecycle email campaigns, webinars, community building, and customer storytelling. Each piece was designed to drive product adoption, strengthen retention, and turn customers into advocates.</p>
+      <div class="ctas">
+        <a class="btn" href="#work">Explore my work</a>
+        <a class="btn ghost" href="mailto:lauraporcincula@gmail.com?subject=Let%27s%20connect%20(from%20your%20portfolio)&amp;body=Hi%20Laura%2C%0A%0AI%20found%20your%20portfolio%20and%20would%20love%20to%20connect.%0A%0AName%3A%0ACompany%3A%0ARole%20or%20project%3A%0A%0A">Email me</a>
+      </div>
+    </div>
+    <div class="portrait">
+      <img src="headshot.webp" width="480" height="480" alt="Laura Porcincula, smiling, with shoulder-length wavy brown hair and a black top">
+    </div>
+  </div>
+  <div class="wrap" style="display:block">
+    <div class="facts">
+      <div><b>6%</b><span>increase in product adoption from my Social Listening workshop series</span></div>
+      <div><b><svg viewBox="0 0 24 24" aria-hidden="true" style="width:24px;height:24px;vertical-align:-3px;margin-right:6px"><path fill="#8a6a2a" d="M7 3h10v2h3v3a4 4 0 0 1-4 4h-.3A5 5 0 0 1 13 14.9V18h3v3H8v-3h3v-3.1A5 5 0 0 1 8.3 12H8a4 4 0 0 1-4-4V5h3V3Zm0 4H6v1a2 2 0 0 0 1 1.7V7Zm10 0v2.7A2 2 0 0 0 18 8V7h-1Z"/></svg>Award winner</b><span>Marketing Innovator Award, October 2024</span></div>
+      <div><b>25+ years</b><span>helping customers succeed, across SaaS, travel tech and hospitality</span></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.about{background:linear-gradient(180deg,#e6efe2,#f4f8f1);border-top:1px solid var(--line)}
+.about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px)}
+.about p{margin:0 0 1rem;max-width:36em}
+.skills{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;padding:0;margin:1.2rem 0 0}
+.skills li{background:#ffffff;color:#1f3d2e;border:1.5px solid #6f9e78;box-shadow:0 2px 6px rgba(31,61,46,.08);padding:.35rem .8rem;border-radius:6px;font-size:14px;font-weight:500}
+@media(max-width:760px){.about .wrap{grid-template-columns:1fr}}
+</style>
+<section class="band about" id="about">
+  <div class="wrap">
+    <div>
+      <h2>About me</h2>
+      <ul class="skills" aria-label="Areas of expertise">
+        <li>Lifecycle email marketing</li><li>Product adoption campaigns</li><li>Webinars and workshops</li><li>Community building</li><li>Customer storytelling</li><li>Customer advocacy</li><li>Product launch messaging</li><li>Onboarding and customer education</li><li>Social listening</li><li>Design in Canva</li><li>AI agent building</li><li>AI-assisted workflows</li><li>Website building with AI</li>
+      </ul>
+    </div>
+    <div>
+      <p>I'm a Customer Marketing Strategist who has spent my career on the customer side of the business. Most recently, I spent five years as a Senior Customer Marketing Strategist at Sprout Social, building programs that grew product adoption, retention, and account growth through lifecycle marketing, community engagement, webinars, and customer stories.</p>
+      <p>Before marketing, I worked directly with customers as an Onboarding Customer Success Manager, a Booking.com Account Executive, and a hospitality leader. That background shapes everything I create: I know what customers need, because I've been the person they called.</p>
+      <p>Lately I've been building with AI: creating agents, automating repeatable marketing work, and building websites like this one. My goal is to be a systems builder, designing AI-powered programs that let one person run what used to take a team.</p>
+      <p>I'm based in Kirkland, Washington, and I'm open to remote roles and to hybrid roles in the Seattle area.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+.work{background:#ffffff;border-top:1px solid var(--line)}
+.work .intro{max-width:40em;margin:.8rem 0 2rem;color:var(--soft)}
+.grid{display:grid;gap:1.25rem}
+.piece{background:var(--card);border:1px solid var(--line);border-radius:10px;box-shadow:0 6px 18px rgba(31,61,46,.08)}
+.piece>summary{list-style:none;cursor:pointer;padding:1.4rem 1.5rem;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.4rem 1rem;align-items:start}
+.piece>summary::-webkit-details-marker{display:none}
+.tag{font-size:13px;font-weight:600;color:var(--lav)}
+.piece h3{font-size:23px;color:var(--ink);grid-column:1}
+.piece .sum{grid-column:1;color:var(--soft);margin:.2rem 0 0;max-width:46em}
+.toggle{grid-column:2;grid-row:1 / span 3;align-self:center;font-weight:600;color:var(--forest);font-size:14px;white-space:nowrap;border:2px solid var(--sage);border-radius:6px;padding:.5rem .9rem}
+.piece>summary:hover .toggle{background:var(--pale)}
+.toggle::after{content:" +"}.piece[open] .toggle::after{content:" −"}
+.toggle .c{display:none}.piece[open] .toggle .o{display:none}.piece[open] .toggle .c{display:inline}
+.award{display:inline-flex;align-items:center;gap:.45rem;margin-top:.6rem;background:var(--goldpale);border:1px solid #e3d3ae;color:#5e4818;font-size:14px;font-weight:600;padding:.35rem .75rem;border-radius:6px;grid-column:1;justify-self:start}
+.award svg{width:20px;height:20px;flex:none}
+.body{padding:0 1.5rem 1.6rem;border-top:1px solid var(--line)}
+.email{max-width:720px;margin:1.4rem auto 0;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:var(--mist)}
+.email .meta{background:var(--card);padding:.9rem 1.2rem;border-bottom:1px solid var(--line);font-size:15px}
+.email .meta p{margin:.15rem 0}.email .meta b{color:var(--forest)}
+.email .text{padding:1.2rem 1.4rem}
+.email .text h4{font-family:Fraunces,Georgia,serif;font-size:21px;margin:1.4rem 0 .4rem;color:var(--forest)}
+.email .text h4:first-child{margin-top:0}
+.email .text p,.email .text li{max-width:62ch}
+.fake-btn{display:inline-block;background:var(--grad-btn);color:#fff;font-weight:600;padding:.6rem 1.2rem;border-radius:6px;margin:.4rem 0}
+.note{font-size:14px;color:var(--soft);font-style:italic}
+.sub{font-family:Fraunces,Georgia,serif;font-size:19px;color:var(--ink);margin:1.6rem auto 0;max-width:720px}
+.links{max-width:720px;margin:1.2rem auto 0;display:flex;flex-wrap:wrap;gap:.75rem}
+@media(max-width:600px){.piece>summary{grid-template-columns:1fr}.toggle{grid-column:1;grid-row:auto;justify-self:start;margin-top:.6rem}.body{padding:0 1rem 1.2rem}.email .text{padding:1rem}}
+</style>
+<section class="band work" id="work">
+  <div class="wrap">
+    <h2>Selected work</h2>
+    <p class="intro">Writing samples from my time at Sprout Social, shown as published. Open any piece to read it in full.</p>
+    <div class="grid">
+
+      <details class="piece" id="social-intelligence">
+        <summary>
+          <span class="tag">Educational article</span>
+          <h3>What we actually mean when we talk about Social Intelligence</h3>
+          <p class="sum">Turns an industry buzzword into a clear, five-step framework, from raw social data to business decisions, then guides readers to the Intelligence Gap report.</p>
+          <span class="toggle"><span class="o">Read article</span><span class="c">Close</span></span>
+        </summary>
+        <div class="body">
+          <div class="email">
+            <div class="meta"><p><b>Subject:</b> What we actually mean when we talk about Social Intelligence</p></div>
+            <div class="text">
+              <p>Social Intelligence is a term that gets thrown around a lot in our industry, often wrapped in enough buzzwords to make anyone's head spin. But at its core, it's a straightforward concept that elevates our work to the rest of the business.</p>
+              <p>Simply put, Social Intelligence is the process of taking the massive amount of noise on social media and turning it into clear, actionable instructions for your entire company. It's the difference between telling your boss people liked a post and telling them the market is shifting toward a specific need—and what to do about it.</p>
+              <p>To understand how it works, it helps to look at the flow from a single comment to a business decision:</p>
+              <ul>
+                <li><strong>Social Data:</strong> This is the raw material. It's every post, tag and comment happening right now.</li>
+                <li><strong>Social Analytics:</strong> This is where we look for the 'what' within our own social profiles and activities. We identify quantitative patterns in performance of our social media execution, like which topics are gaining engagement from our posts and responses.</li>
+                <li><strong>Social Listening:</strong> This is where we find the 'what' beyond our owned profiles and activity. We identify quantitative and qualitative patterns, to understand market perspectives and conversations from audiences outside of our own profiles and posts performance.</li>
+                <li><strong>Social Insights:</strong> This is where we uncover the 'why'. We use the analysis from both Social Analytics and Listening to understand the context behind the numbers and what it actually means for the brand.</li>
+                <li><strong>Social Intelligence:</strong> This is the application. It's when you take those insights regardless of their source and use them to make a decision—like changing a customer service protocol, updating a product feature or pivoting a campaign.</li>
+              </ul>
+              <h4>Why Social Intelligence is your source of truth</h4>
+              <p>Most business data is internal and lagging. It tells you what people bought or how they navigated your website weeks ago. Social Intelligence is external and real-time. It gives you a look at the human truth of what's happening in the market the second it happens.</p>
+              <p>When we use Social Intelligence, we aren't just managing a channel; we're acting as the eyes and ears of the entire organization. It helps us seize opportunities before they pass and ensures that when the business moves, it's moving based on what customers actually want, not just a hunch.</p>
+              <p>In short, it's about moving with speed and confidence. When you have the full picture, your strategy stops being a guess and starts being a competitive advantage.</p>
+              <h4>Close the intelligence gap</h4>
+              <p>Now that you have a handle on the basics, it's time to look at how this plays out in the real world. We recently released our latest Social Intelligence report, The Intelligence Gap, which found that while 98% of us agree social data is valuable, 86% of professionals admit to missing critical business opportunities because insights arrived too late or stayed stuck in a silo. Head over to the full report to see how you can start using social data to drive outcomes that move your business forward.</p>
+              <p><strong>Get your copy:</strong> The Intelligence Gap: Why Organizations Are Falling Behind in the Age of Real-Time Insight</p>
+            </div>
+          </div>
+        </div>
+      </details>
+
+      <details class="piece" id="behaviour-interactive">
+        <summary>
+          <span class="tag">Customer story</span>
+          <h3>Scaling trust in unowned spaces: how Behaviour Interactive built community on Reddit</h3>
+          <p class="sum">A customer story on why the studio behind Dead by Daylight stopped trying to own its community, and the four-step process its team uses instead.</p>
+          <span class="toggle"><span class="o">Read story</span><span class="c">Close</span></span>
+        </summary>
+        <div class="body">
+          <div class="email">
+            <div class="meta"><p><b>Subject:</b> Scaling trust in unowned spaces: Why Behaviour Interactive stopped trying to own their community, and what they did instead.</p></div>
+            <div class="text">
+              <h4>Presence &gt; ownership</h4>
+              <p>Behaviour Interactive knows that its audience values human interaction over marketing scripts and corporate jargon. Eric Pope, at the helm of Behaviour Interactive's community strategy, views the brand's presence on Reddit not as an owner of the space, but as a helpful neighbor. By shifting the social strategy in this channel from distant broadcast to active participation, the team has turned Reddit into a high-stakes, high-reward feedback loop.</p>
+              <h4>The how</h4>
+              <p>Eric's team uses a specific, four-step process to bridge the gap:</p>
+              <ol>
+                <li><strong>Lurk and learn protocol:</strong> Every individual subreddit is its own community with its own norms and rules. Before posting a comment or thread for the first time on a new subreddit, the team spends weeks observing. They map out the unwritten rules and shared expectations of the community to ensure they do not disrupt the existing vibe. Know that Redditors are very corpo-phobic by nature, so finding the proper human approach is absolutely key in those initial posts.</li>
+                <li><strong>Shared developer account:</strong> While striking the right human tone is key, the privacy and safety of your team are hugely important. You want to be able to address the hard topics and difficult conversations, and doing that with a personal account can easily go south, leading to targeted "dogpiling", toxicity and hate. Eric's team uses a single shared account for official responses. This creates a consistent voice while protecting individual employees from being singled out.</li>
+                <li><strong>Partnering with the gatekeepers:</strong> Subreddits are generally run by independent, completely volunteer moderators, not the brand. Instead of trying to take control from them, Eric's team dedicates time and energy to meaningfully support these mods. They do so with assets, access and privileged information. This makes the mods' lives easier and fosters a sense of camaraderie and partnership between the moderators and the brand. Remember that your moderators have goals of their own (officially written or not) for their subreddit, much like you do for your owned channels, so understanding your brand's role as a means to better help them achieve their goals and grow their sub will open a lot of doors.</li>
+                <li><strong>Zero-click content:</strong> While Eric's team does content planning for the Dead by Daylight subreddit, they do not try to drive traffic away from the platform by linking out to their own site. Redditors want to stay on Reddit. Understanding this, the team tailors their content (ex. blogs and patch notes) directly for the Reddit feed, allowing users to get the value they need without ever leaving the app. This also helps with the previously mentioned corpo-phobia and authenticity: by not shuttling them to a fully branded web domain, you're allowing them to be part of the community without sacrificing any of their values.</li>
+              </ol>
+              <p>By prioritizing relationships over return, Eric has turned an unowned online space into one of Behaviour Interactive's most valuable assets; a space where honest, constructive conversations happen with customers just a click away. In relinquishing attempts to control the platform, Eric and his team unlocked a connection to their brand that players can finally trust.</p>
+            </div>
+          </div>
+        </div>
+      </details>
+
+      <details class="piece" id="trellis">
+        <summary>
+          <span class="tag">Product release email</span>
+          <h3>Turn data overload into clear insights with Trellis</h3>
+          <p class="sum">Launch announcement for Sprout's AI agent in Social Listening, written to show busy customers what they gain and how to start using it right away.</p>
+          <span class="toggle"><span class="o">Read email</span><span class="c">Close</span></span>
+        </summary>
+        <div class="body">
+          <div class="email">
+            <div class="meta"><p><b>Subject:</b> Turn data overload into clear insights with Trellis</p></div>
+            <div class="text">
+              <p>Our AI agent Trellis just went live to all customers in Social Listening.</p>
+              <p>What does this mean for you? The time to actionable listening insight has just decreased to almost nothing. You get to speak with an incredibly smart teammate that brings insights you didn't know you needed.</p>
+              <p>We know teams are stretched thin and managing a firehose of data can feel overwhelming. Trellis is designed to help you stop reacting and start leading. You can delegate complex research and get custom answers to your most pressing business questions in seconds.</p>
+              <p class="note">An interactive GIF of Trellis in action appeared here in the original email.</p>
+              <p>Here are a few ways Trellis can lighten your load:</p>
+              <ul>
+                <li>Ask high-level strategic questions—like what themes drove engagement for a competitor this quarter—and receive tailored recommendations for your next campaign</li>
+                <li>Hand off tasks like summarizing product feedback or analyzing sentiment spikes to get direct, clear insights</li>
+                <li>Not sure how to ask for what you need? Trellis offers smart query guidance to help you build the perfect prompt so you always extract the most accurate answers</li>
+              </ul>
+              <p>This is all about freeing up your time for the creative, high-impact work you want to be doing.</p>
+            </div>
+          </div>
+        </div>
+      </details>
+
+      <details class="piece" id="workshops">
+        <summary>
+          <span class="tag">Event marketing campaign</span>
+          <h3>Social Listening: Transforming Insights into Actions, a two-part workshop series</h3>
+          <p class="sum">The invitation and follow-up emails for a two-part interactive workshop series in The Arboretum, Sprout's customer community. The series drove a 6% increase in product adoption and earned me a Marketing Innovator Award.</p>
+          <span class="award">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#8a6a2a" d="M7 3h10v2h3v3a4 4 0 0 1-4 4h-.3A5 5 0 0 1 13 14.9V18h3v3H8v-3h3v-3.1A5 5 0 0 1 8.3 12H8a4 4 0 0 1-4-4V5h3V3Zm0 4H6v1a2 2 0 0 0 1 1.7V7Zm10 0v2.7A2 2 0 0 0 18 8V7h-1Z"/></svg>
+            Marketing Innovator Award, October 2024
+          </span>
+          <span class="toggle"><span class="o">Read emails</span><span class="c">Close</span></span>
+        </summary>
+        <div class="body">
+          <p class="sub">Email 1: Invitation</p>
+          <div class="email">
+            <div class="meta"><p><b>Subject:</b> Back by Popular Demand: Social Listening Workshops</p><p><b>Preview text:</b> An interactive Social Listening Workshop Series from Sprout</p></div>
+            <div class="text">
+              <p>Hi {{first name}},</p>
+              <p>We heard you loud and clear! The demand was overwhelming, and we're thrilled to announce that The Arboretum Community is bringing back the Social Listening Workshops, a two-part series that will transform the way you gather and act on market insights.</p>
+              <p>Imagine having a market expert at your fingertips, ready to identify trends, uncover patterns, and gauge sentiment around your organization, products, and industry. With Social Listening, you can do all of that and more—without the time and cost of traditional market research.</p>
+              <p>Join us on March 6th and March 20th at 11 a.m. CT for Social Listening: Transforming Insights into Actions, an interactive and engaging workshop series. This event will not only sharpen your Social Listening skills but also equip you with an actionable plan to influence every aspect of your business.</p>
+              <p>In this two-part, interactive workshop, you'll learn how to:</p>
+              <ul><li>Create a Social Listening strategy from scratch</li><li>Create Listening Queries that return actionable insights</li><li>Digest insights to tell a holistic story to your stakeholders</li><li>Create reports to share across your entire organization</li></ul>
+              <p>Our experts will walk you through each step of the process so you can leave this workshop feeling confident in your Social Listening skills and ready to share critical insights across your organization.</p>
+              <p><span class="fake-btn">Save your seat</span></p>
+              <p>This two-part event will be highly interactive, so we recommend securing the time to attend live. Know someone on your team who would be a great fit for this workshop? Share this event with them!</p>
+            </div>
+          </div>
+          <p class="sub">Email 2: Session one recap and session two reminder</p>
+          <div class="email">
+            <div class="text">
+              <p>Hi {{first name}},</p>
+              <p>Missed the first session of Social Listening: Transforming Insights into Actions? No worries—you can catch up now on-demand! We kicked off the two-part series with a deep dive into building effective queries for gathering the right data.</p>
+              <p>Now, it's time to put those insights to work. Join us for session two on March 20 at 11 a.m. CT. We'll guide you through evaluating your data, uncovering key trends and crafting a compelling story to share across your organization.</p>
+              <p>In this session, we'll discuss:</p>
+              <ul><li>How to digest insights and tell a compelling story</li><li>Building reports that inform strategy and decision-making</li></ul>
+              <p>Watch session one on-demand to see how we approach a Social Listening strategy—then join us live to bring your insights to life.</p>
+              <p><span class="fake-btn">Save your seat</span></p>
+            </div>
+          </div>
+        </div>
+      </details>
+
+      <details class="piece" id="getting-started">
+        <summary>
+          <span class="tag">Webinar landing page</span>
+          <h3>Getting Started with Sprout</h3>
+          <p class="sum">Landing page copy for a recurring weekly onboarding webinar that gives new users the core workflows to get value from day one.</p>
+          <span class="toggle"><span class="o">Read page</span><span class="c">Close</span></span>
+        </summary>
+        <div class="body">
+          <div class="email">
+            <div class="meta"><p><b>Event name:</b> Getting Started with Sprout</p><p><b>Time:</b> Tuesdays at 10am CT</p></div>
+            <div class="text">
+              <p>For new users, this expert-led webinar lays out the basics of using Sprout Social to achieve your goals. We'll walk you through the essential workflows that transform Sprout from a simple tool into the foundation of your social team's central operating system. From initial account and profile configuration to publishing on-brand at scale and the nuances of social media ROI reporting, you'll gain the skills needed to use Sprout to deliver measurable impact immediately.</p>
+              <h4>What you will learn</h4>
+              <ul>
+                <li><strong>Optimize your workspace:</strong> Navigate account and profile settings to align workflows to your strategy and get the most out of your Sprout Social investment.</li>
+                <li><strong>Purposeful Publishing:</strong> Plan, create, and collaborate on content and campaigns with tools that keep your team aligned and efficient.</li>
+                <li><strong>Elevated Customer Care:</strong> Master the Smart Inbox to reduce response times, manage cases, and deliver meaningful interactions to engage with your community at scale.</li>
+                <li><strong>Strategic Reporting:</strong> Analyze your social data to show real ROI impact, help you tell a stronger brand story and deliver meaningful insights that influence strategic decisions across the business.</li>
+              </ul>
+              <p>Whether your organization is new to the Sprout Social community or you are joining an existing team, this foundational training ensures you are set up for long-term success.</p>
+              <p><span class="fake-btn">Secure your spot now!</span></p>
+            </div>
+          </div>
+        </div>
+      </details>
+
+    </div>
+  </div>
+</section>
+
+<style>
+.career{background:linear-gradient(180deg,#e6efe2,#f4f8f1);border-top:1px solid var(--line)}
+.timeline{list-style:none;margin:2rem 0 0;padding:0;border-left:3px solid #a9c3a0;max-width:820px}
+.timeline li{position:relative;padding:0 0 1.8rem 1.6rem}
+.timeline li::before{content:"";position:absolute;left:-10px;top:.35rem;width:17px;height:17px;border-radius:50%;background:#2f5d46;border:3px solid #f4f8f1;box-shadow:0 0 0 2px #2f5d46}
+.timeline h3{font-size:22px}
+.timeline .org{font-weight:600;color:var(--forest);margin:.2rem 0 .4rem}
+.timeline p{margin:0;max-width:62ch}
+</style>
+<section class="band career" id="career">
+  <div class="wrap">
+    <h2>Career</h2>
+    <ol class="timeline">
+      <li>
+        <h3>Senior Customer Marketing Strategist</h3>
+        <p class="org">Sprout Social · 5 years</p>
+        <p>Led Customer Marketing programs for product adoption, retention, account growth, and customer advocacy through lifecycle email, community engagement, webinars, and customer storytelling. Won the Marketing Innovator Award (October 2024) for a Social Listening workshop series that increased product adoption by 6%.</p>
+      </li>
+      <li>
+        <h3>Onboarding Customer Success Manager</h3>
+        <p class="org">Sprout Social</p>
+        <p>Owned onboarding and implementation for new customers. Ran large onboarding webinars, created learning courses, and trained customers on technical Boolean query setup and strategy in plain language.</p>
+      </li>
+      <li>
+        <h3>Account Executive</h3>
+        <p class="org">Booking.com</p>
+        <p>Grew partner accounts, then covered tech support, implementation, and customer success in one role, sharing hotel marketing strategies with partners. Named top performer for Q1 2018 during a product migration, and represented the product at trade shows.</p>
+      </li>
+      <li>
+        <h3>Hospitality Leadership</h3>
+        <p class="org">Suncadia · Hyatt · Semiahmoo</p>
+        <p>More than a decade of guest-facing leadership: managed Suncadia's reservation call center, and grew at Hyatt from overnight front desk agent to housekeeping manager and front office manager.</p>
+      </li>
+      <li>
+        <h3>Volunteer Marketing Manager</h3>
+        <p class="org">Juanita Girls Basketball Club · since 2018</p>
+        <p>Run much of the club's digital marketing. Served as program director from August 2021 to March 2024.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<style>
+.contact{background:linear-gradient(135deg,#f4f8f1 0%,#dbe8d5 50%,#c6dbbd 100%);text-align:center;border-top:1px solid var(--line)}
+.contact p{max-width:34em;margin:1rem auto 1.6rem;color:var(--ink);font-size:18px}
+.contact .ctas{display:flex;flex-wrap:wrap;gap:.75rem;justify-content:center}
+.contact .addr{font-size:15px;margin-top:1.2rem;color:var(--ink)}
+.contact .btn.ghost{border-color:#2f5d46;background:rgba(255,255,255,.55)}
+footer{background:#ffffff;border-top:1px solid var(--line)}
+footer{text-align:center;font-size:14px;color:var(--soft);padding:1.4rem 16px}
+</style>
+<section class="band contact" id="contact">
+  <div class="wrap">
+    <h2 style="color:#1f3d2e">Let's work together</h2>
+    <p>I'm looking for my next Customer Marketing, Community, or Customer Education role. If my work fits what your team needs, let's connect.</p>
+    <div class="ctas">
+      <a class="btn" href="mailto:lauraporcincula@gmail.com?subject=Let%27s%20connect%20(from%20your%20portfolio)&amp;body=Hi%20Laura%2C%0A%0AI%20found%20your%20portfolio%20and%20would%20love%20to%20connect.%0A%0AName%3A%0ACompany%3A%0ARole%20or%20project%3A%0A%0A">Email me</a>
+      <a class="btn ghost" href="https://www.linkedin.com/in/lauraporcincula/">Connect on LinkedIn</a>
+    </div>
+    <p class="addr">Email: <a href="mailto:lauraporcincula@gmail.com">lauraporcincula@gmail.com</a></p>
+  </div>
+</section>
+</main>
+<footer>© 2026 Laura Porcincula · Kirkland, Washington</footer>
+</body>
+</html>
