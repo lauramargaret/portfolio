@@ -80,7 +80,6 @@ Fonts: [Lora](https://fonts.google.com/specimen/Lora) for headings and [Montserr
 | File | What it is |
 | --- | --- |
 | `index.html` | The entire website |
-| `headshot.webp` | My headshot |
 | `og-image.png` | The link preview image |
 
 ---
@@ -93,7 +92,7 @@ You're welcome to borrow the layout, structure, and code ideas for your own port
 
 ## Let's connect
 
-- **Email:** [lauraporcincula@gmail.com](mailto:lauraporcincula@gmail.com)
 - **LinkedIn:** [linkedin.com/in/lauraporcincula](https://www.linkedin.com/in/lauraporcincula/)
+- **Portfolio:** [lauramargaret.github.io/portfolio](https://lauramargaret.github.io/portfolio/)
 
 I'm open to full-time, fractional, and freelance work in Customer Marketing, Community, Customer Education, Customer Experience, and Customer Programs.
