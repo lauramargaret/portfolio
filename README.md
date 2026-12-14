@@ -66,12 +66,16 @@ When you share your link on LinkedIn or in email, a preview card shows a title, 
 | Use | Color |
 | --- | --- |
 | Background | White `#FFFFFF` |
-| Light sections | Sage gradient `#E6EFE2` to `#F4F8F1` |
-| Headings | Deep forest `#1F3D2E` |
-| Buttons and accents | Forest `#2F5D46` |
-| Award trophy | Antique gold `#8A6A2A` |
+| Light sections | Soft lavender `#F6F2FF`, mint `#EEFBF7` and peach `#FFF5F0` bands with wavy edges |
+| Headings and buttons | Deep ink `#131129` |
+| Body text | Muted ink `#4A4560` |
+| Labels, links and icons | Deep violet `#6A4FD8` |
+| Card accents | Peach `#FFB59A`, violet `#A98FFF`, teal `#6FF0D4`, pink `#FF8FB8` |
+| Gradient heading phrases | `#D9607A` to `#6A4FD8` to `#0B8A73` |
 
-Fonts: [Lora](https://fonts.google.com/specimen/Lora) for headings and [Montserrat](https://fonts.google.com/specimen/Montserrat) for body text, both free from Google Fonts.
+The colors and fonts match my fractional Customer Marketing site, so both sites feel like one brand.
+
+Fonts: [Fraunces](https://fonts.google.com/specimen/Fraunces) for headings and [Montserrat](https://fonts.google.com/specimen/Montserrat) for body text, both free from Google Fonts.
 
 ---
 
