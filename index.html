@@ -91,6 +91,7 @@ nav ul a:hover{color:var(--forest);text-decoration:underline}
 .facts div:nth-child(4n+1){--c:var(--peach)}.facts div:nth-child(4n+2){--c:var(--violet)}.facts div:nth-child(4n+3){--c:var(--teal)}.facts div:nth-child(4n){--c:var(--pink)}
 .facts b{display:flex;align-items:center;gap:.4rem;font-family:"Fraunces",Georgia,serif;font-size:30px;line-height:1.1;color:var(--ink);font-weight:400}
 .facts b svg{width:24px;height:24px;flex:none}
+.emo{font-family:"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif;font-style:normal;font-weight:400;line-height:1}.facts .emo{font-size:24px}.award .emo{font-size:18px}
 .facts span{font-size:15px;color:var(--soft)}.facts strong{color:var(--deep)}
 @media(max-width:760px){.facts{grid-template-columns:1fr}}
 </style>
@@ -103,7 +104,7 @@ nav ul a:hover{color:var(--forest);text-decoration:underline}
     <a class="btn ghost" href="#journey"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h12v16H6a2 2 0 0 0-2 2V5Z"/><path d="M4 19a2 2 0 0 1 2-2h12"/><path d="M9 8h5"/></svg>Explore my playbook</a>
   </div>
   <div class="facts">
-    <div><b><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#6A4FD8" d="M7 3h10v2h3v3a4 4 0 0 1-4 4h-.3A5 5 0 0 1 13 14.9V18h3v3H8v-3h3v-3.1A5 5 0 0 1 8.3 12H8a4 4 0 0 1-4-4V5h3V3Zm0 4H6v1a2 2 0 0 0 1 1.7V7Zm10 0v2.7A2 2 0 0 0 18 8V7h-1Z"/></svg>Award winner</b><span>Marketing Innovator Award, October 2024</span></div>
+    <div><b><span class="emo" aria-hidden="true">🏆</span>Award winner</b><span>Marketing Innovator Award, October 2024</span></div>
     <div><b>25+ years</b><span><strong>supporting customers</strong> in hospitality, travel tech, and SaaS</span></div>
     <div><b>6%</b><span>increase in product adoption from my Social Listening workshop series</span></div>
     <div><b>800+</b><span>registrations for my Social Listening workshop series, with 60% attendance</span></div>
@@ -116,7 +117,7 @@ nav ul a:hover{color:var(--forest);text-decoration:underline}
 .pain .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,5vw,64px);align-items:center}
 .pain ul{list-style:none;margin:0;padding:0;display:grid;gap:.75rem}
 .pain li{background:#fff;border:0;border-radius:14px;padding:1rem 1.2rem 1rem 3.2rem;position:relative;font-weight:500;box-shadow:0 2px 6px rgba(19,17,41,.06),0 14px 34px rgba(106,79,216,.14)}
-.pain li::before{content:"";position:absolute;left:1.1rem;top:1.1rem;width:22px;height:22px;border-radius:50%;background:#6A4FD8 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23131129' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5 9-10'/%3E%3C/svg%3E") center/14px no-repeat}
+.pain li::before{content:"";position:absolute;left:1.1rem;top:1.1rem;width:22px;height:22px;border-radius:50%;background:#6A4FD8 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5 9-10'/%3E%3C/svg%3E") center/14px no-repeat}
 .pain .answer{font-family:"Fraunces",Georgia,serif;font-style:italic;font-size:24px;color:var(--forest);margin:1.2rem 0 0}
 @media(max-width:760px){.pain .wrap{grid-template-columns:1fr}}
 </style>
@@ -155,7 +156,7 @@ nav ul a:hover{color:var(--forest);text-decoration:underline}
     <p style="color:var(--soft);margin:.8rem 0 0">More than a decade in hospitality taught me that guests need something different at every point in their stay. So do customers. Choose a stage to open the work I created for it.</p>
     <div class="stages">
       <button class="stage" type="button" data-go="getting-started">
-        <span class="ic"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="10" y="12" width="28" height="20" rx="3" fill="#D9CCFF"/><rect x="10" y="17" width="28" height="4" fill="#6A4FD8"/><circle cx="31" cy="27" r="2" fill="#fff"/><rect x="15" y="25" width="10" height="2.5" rx="1" fill="#fff"/><ellipse cx="24" cy="39" rx="13" ry="3" fill="#EFEAFF"/></svg></span>
+        <span class="ic"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="10" y="12" width="28" height="20" rx="3" fill="#FFB59A"/><rect x="10" y="17" width="28" height="4" fill="#E8805C"/><circle cx="31" cy="27" r="2" fill="#fff"/><rect x="15" y="25" width="10" height="2.5" rx="1" fill="#fff"/><ellipse cx="24" cy="39" rx="13" ry="3" fill="#FFE6DA"/></svg></span>
         <b>Check-in</b><span>Onboarding that makes new users feel welcome and ready</span>
       </button>
       <button class="stage" type="button" data-go="workshops">
@@ -163,11 +164,11 @@ nav ul a:hover{color:var(--forest);text-decoration:underline}
         <b>Concierge</b><span>Programs and launches that guide customers to what they need</span>
       </button>
       <button class="stage" type="button" data-go="social-intelligence">
-        <span class="ic"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="9" y="22" width="30" height="10" rx="2" fill="#D9CCFF"/><rect x="11" y="16" width="11" height="7" rx="3" fill="#fff" stroke="#A98FFF" stroke-width="2"/><rect x="7" y="14" width="4" height="22" rx="1.5" fill="#6A4FD8"/><rect x="37" y="20" width="4" height="16" rx="1.5" fill="#6A4FD8"/><ellipse cx="24" cy="40" rx="13" ry="3" fill="#EFEAFF"/></svg></span>
+        <span class="ic"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="9" y="22" width="30" height="10" rx="2" fill="#6FF0D4"/><rect x="11" y="16" width="11" height="7" rx="3" fill="#fff" stroke="#6FF0D4" stroke-width="2"/><rect x="7" y="14" width="4" height="22" rx="1.5" fill="#1FB394"/><rect x="37" y="20" width="4" height="16" rx="1.5" fill="#1FB394"/><ellipse cx="24" cy="40" rx="13" ry="3" fill="#D7FAF1"/></svg></span>
         <b>The stay</b><span>Education that keeps customers learning and coming back</span>
       </button>
       <button class="stage" type="button" data-go="behaviour-interactive">
-        <span class="ic"><svg viewBox="0 0 48 48" aria-hidden="true"><g fill="#6A4FD8"><path d="M8 22l1.6 3.3 3.6.5-2.6 2.5.6 3.6L8 30.2l-3.2 1.7.6-3.6-2.6-2.5 3.6-.5Z"/><path d="M40 22l1.6 3.3 3.6.5-2.6 2.5.6 3.6L40 30.2l-3.2 1.7.6-3.6-2.6-2.5 3.6-.5Z"/></g><path d="M24 9l3.5 7.1 7.8 1.1-5.6 5.5 1.3 7.8-7-3.7-7 3.7 1.3-7.8-5.6-5.5 7.8-1.1Z" fill="#6A4FD8"/><ellipse cx="24" cy="40" rx="13" ry="3" fill="#EFEAFF"/></svg></span>
+        <span class="ic"><svg viewBox="0 0 48 48" aria-hidden="true"><g fill="#FF8FB8"><path d="M8 22l1.6 3.3 3.6.5-2.6 2.5.6 3.6L8 30.2l-3.2 1.7.6-3.6-2.6-2.5 3.6-.5Z"/><path d="M40 22l1.6 3.3 3.6.5-2.6 2.5.6 3.6L40 30.2l-3.2 1.7.6-3.6-2.6-2.5 3.6-.5Z"/></g><path d="M24 9l3.5 7.1 7.8 1.1-5.6 5.5 1.3 7.8-7-3.7-7 3.7 1.3-7.8-5.6-5.5 7.8-1.1Z" fill="#E5588C"/><ellipse cx="24" cy="40" rx="13" ry="3" fill="#FFE0EC"/></svg></span>
         <b>Five-star review</b><span>Advocacy and stories from customers who love you</span>
       </button>
     </div>
@@ -341,7 +342,7 @@ nav ul a:hover{color:var(--forest);text-decoration:underline}
           <h3>Social Listening: Transforming Insights into Actions, a two-part workshop series</h3>
           <p class="sum">The invitation and follow-up emails for a two-part interactive workshop series in The Arboretum, Sprout's customer community. The series drove a 6% increase in product adoption and earned me a Marketing Innovator Award.</p>
           <span class="award">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#6A4FD8" d="M7 3h10v2h3v3a4 4 0 0 1-4 4h-.3A5 5 0 0 1 13 14.9V18h3v3H8v-3h3v-3.1A5 5 0 0 1 8.3 12H8a4 4 0 0 1-4-4V5h3V3Zm0 4H6v1a2 2 0 0 0 1 1.7V7Zm10 0v2.7A2 2 0 0 0 18 8V7h-1Z"/></svg>
+            <span class="emo" aria-hidden="true">🏆</span>
             Marketing Innovator Award, October 2024
           </span>
           <span class="toggle"><span class="o">View campaign</span><span class="c">Close</span></span>
