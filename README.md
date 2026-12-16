@@ -85,6 +85,8 @@ Fonts: [Fraunces](https://fonts.google.com/specimen/Fraunces) for headings and [
 | --- | --- |
 | `index.html` | The entire website |
 | `og-image.png` | The link preview image |
+| `favicon.svg`, `favicon-96.png` | The small "LP" icon in the browser tab |
+| `apple-touch-icon.png` | The icon shown when someone saves the site to their phone's Home Screen |
 
 ---
 
